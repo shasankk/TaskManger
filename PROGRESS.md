@@ -3,7 +3,7 @@
 ## Status
 - **Current Phase:** Phase 1: Node.js Core Fundamentals
 - **Current Day:** Day 3
-- **Next Concept:** Concept 11: What is Node.js? REPL & script execution
+- **Next Concept:** Concept 12: Core Module: path
 
 ---
 
@@ -20,4 +20,8 @@
 ### Session 3 (June 24-29, 2026)
 - **What was covered:** Concept 7: Async JS (Callbacks, Promises, Async/Await, and Event Loop), Concept 8: Modules (CommonJS vs ES Modules).
 - **Task completed:** Completed Phase 0 foundations, including async JS tasks and module importing/exporting in calculator.js/result.js.
-- **What's next:** Phase 1: Node.js Core Fundamentals (Concept 11).
+
+### Session 4 (July 3, 2026)
+- **What was covered:** Concept 11: What is Node.js? REPL & script execution.
+- **Task completed:** Practiced interactive JavaScript execution using Node REPL in the terminal.
+- **What's next:** Concept 12: Core Module: path.
